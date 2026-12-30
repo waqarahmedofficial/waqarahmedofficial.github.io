@@ -58,3 +58,6 @@ Sample folder for each service: https://github.com/waqarahmedofficial/waqarahmed
 - Each premium service was built as a complete practice project and independently verified 100/100 before being offered; the verified result is stated on its portfolio card and in its sample folder.
 - Specialist compliance-data services (bordereaux, UK CBAM, UK packaging EPR, EU battery passport, EUDR, EU e-invoicing) are data-preparation services: data collection, cleaning, validation and return-ready files — not legal advice, registration or filing.
 - Working style: written-only communication, fixed scope and fixed price agreed in writing before work starts, half upfront / half on completion for fixed projects.
+
+## Featured pilot
+- Supplier price list comparison by SKU — Excel work sample with fictional data, changed prices, duplicate SKUs and unmatched rows. Pilot: $25 for 25 supplier rows. https://waqarahmedofficial.github.io/supplier-price-check.html
